@@ -140,7 +140,9 @@ input[type="file"] { display: none; }
 
 .win-line-flash { position: absolute; inset: 0; z-index: 14; pointer-events: none; border-radius: 6px; opacity: 0; background: radial-gradient(ellipse at center, rgba(251,191,36,0.18) 0%, transparent 70%); transition: opacity 0.1s; }
 .reel-unit { flex: 1; position: relative; overflow: hidden; }
-.reel-unit::before, .reel-unit::after { content: ''; position: absolute; left: 0; right: 0; height: 22%; z-index: 5; pointer-events: none; display: none; }
+.reel-unit::before, .reel-unit::after { content: ''; position: absolute; left: 0; right: 0; height: 32%; z-index: 5; pointer-events: none; }
+.reel-unit::before { top: 0; background: linear-gradient(to bottom, rgba(0,0,0,0.75), transparent); }
+.reel-unit::after  { bottom: 0; background: linear-gradient(to top,   rgba(0,0,0,0.75), transparent); }
 .reel-divider { width: 4px; flex-shrink: 0; }
 .reel-strip { position: absolute; width: 100%; top: 0; left: 0; will-change: transform; }
 
